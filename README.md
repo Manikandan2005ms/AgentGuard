@@ -134,7 +134,7 @@ docs/PHASES.md     The phase-by-phase build and launch guide
 ## Tests
 
 ```bash
-npm test          # 66 tests: policy rules, risk weights, decision matrix + "AI can only escalate", compiler, toolkit policy, policy simulator, injection fixtures
+npm test          # 89 tests: policy rules, risk weights, decision matrix + "AI can only escalate", compiler, toolkit policy, policy simulator, injection fixtures, Gemini adapter, anomaly rules
 npm run typecheck
 ```
 
@@ -146,6 +146,7 @@ The database is a free **Supabase** project: set the API's `DATABASE_URL` to its
 
 ## Judge test drive
 
+- Demo video: https://www.youtube.com/watch?v=MuFzFcioFJs
 - Dashboard: **https://agentguard-dashboard-2s42.onrender.com** · API: https://agentguard-api-15j3.onrender.com · Demo stores: https://agentguard-stores.onrender.com
 - No login needed: the demo PayPal **sandbox** wallet is already connected. The free hosting sleeps when idle, so the first page can take about a minute to wake.
 - Steps: open **Try it** and run the four scenarios (attack blocked, one-tap approval, PayPal Agent Toolkit ops agent, without AgentGuard). Each takes one to three minutes, because every payment runs several AI checks on Gemini's free tier. Watch the **Live**, **Audit log** and **Threats** pages update. Then open **Insights**, switch to **Build + AI** and click **Flag anything suspicious**: the Sentinel agent places alert widgets on the *Sentinel alerts* page (or press **Scan now** for the same rules without AI). **Reset demo** restores everything. Or import `postman/AgentGuard.postman_collection.json`, set `baseUrl`, and run folder 2 in order.

@@ -74,7 +74,7 @@ paypal-orders-api, paypal-vault, paypal-webhooks, paypal-reporting, paypal-agent
 
 ## Video demo link
 
-(paste your YouTube link here after uploading the video)
+https://www.youtube.com/watch?v=MuFzFcioFJs
 
 ### YouTube upload text
 

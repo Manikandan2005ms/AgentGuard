@@ -173,7 +173,7 @@ npm run dev                   # terminal 2: API :4000, dashboard :3000, stores :
 npm test
 ```
 
-**Done when:** tests pass (66/66 today). Tune weights in `RISK_WEIGHTS` if your demo needs it, and re-run the tests.
+**Done when:** tests pass (89/89 today). Tune weights in `RISK_WEIGHTS` if your demo needs it, and re-run the tests.
 
 ---
 
